@@ -1,4 +1,4 @@
-# Linux Apps Installer
+# Linux Setup
 
 Conjunto de scripts Bash que **configura um Ubuntu (GNOME) do zero**: instala as ferramentas de
 desenvolvimento e os aplicativos do dia a dia, aplica o tema Dracula, remove programas que não são usados
@@ -32,8 +32,8 @@ Você roda um único comando, escolhe o que quer em uma janela de seleção (zen
 ## Início rápido
 
 ```bash
-git clone <url-do-repositorio> linux_apps_installer
-cd linux_apps_installer
+git clone <url-do-repositorio> linux_setup
+cd linux_setup
 bash main.sh
 ```
 
@@ -356,7 +356,7 @@ update-mime-database ~/.local/share/mime
 ## Estrutura do projeto
 
 ```
-linux_apps_installer/
+linux_setup/
 ├── main.sh                          # Ponto de entrada: menu zenity + orquestração
 ├── src/                             # Um instalador por app
 │   ├── default-pack.sh              #   Configuração base (sempre executada)

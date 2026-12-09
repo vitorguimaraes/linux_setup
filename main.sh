@@ -127,7 +127,7 @@ to_install=$(zenity --list \
     --checklist \
     --width 350 \
     --height 510 \
-    --title "Apps Installer" \
+    --title "Linux Setup" \
     --text "<b>Choose apps to install</b>" \
     --column "" --column "Apps" --column "Installed?"\
     False "Docker" "${array[docker]}" \
