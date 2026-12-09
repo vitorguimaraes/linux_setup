@@ -199,7 +199,7 @@ sozinho no navegador ao fim da instalação.
 | Ferramenta | Função |
 |---|---|
 | **Ghostty** (snap) | Emulador de terminal rápido, com renderização por GPU |
-| **zsh** | Shell com completar melhor; vira o shell padrão (`chsh`) |
+| **zsh** | Shell com completar melhor; vira o shell padrão (`chsh`). `Ctrl+←/→` e `Ctrl+Delete/Backspace` trabalham por palavra |
 | **Starship** | Prompt minimalista: pasta, branch do git e `❯`, com paleta Dracula |
 | **eza** | `ls` moderno, com cores e ícones |
 | **bat** | `cat` com *syntax highlight* |

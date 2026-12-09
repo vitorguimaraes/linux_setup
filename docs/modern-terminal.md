@@ -11,7 +11,7 @@ A aba **Laboratório** da mesma página ([`#lab`](terminal-customization.html#la
 | Ferramenta | Para que serve | Como usar |
 |---|---|---|
 | **Ghostty** | Emulador de terminal rápido (renderização por GPU). Substitui o Hyper. | `Ctrl+Alt+T` abre o terminal. Config em `~/.config/ghostty/config.ghostty`. |
-| **zsh** | Shell com completar melhor que o bash. Vira o shell padrão (`chsh`). | Faça logout/login para valer. `Tab` completa e abre menu de seleção. |
+| **zsh** | Shell com completar melhor que o bash. Vira o shell padrão (`chsh`). | Faça logout/login para valer. `Tab` completa e abre menu de seleção. `Ctrl+←/→` pula por palavra, `Ctrl+Delete` apaga a palavra à frente e `Ctrl+Backspace` a palavra anterior. |
 | **Starship** | Prompt (a linha antes do cursor): mostra pasta, branch do git, versões de linguagens, etc. Substitui o Powerlevel10k. | Automático. Config em `~/.config/starship.toml`. |
 | **eza** | `ls` moderno: cores, ícones, árvore, status do git. Substitui o `exa` (sem manutenção). | `ls`, `ll`, `lt` (aliases abaixo) ou `eza --git -l`. |
 | **bat** | `cat` com syntax highlight e números de linha. No Ubuntu o binário se chama `batcat`. | `cat arquivo.py` (alias) ou `batcat -A arquivo` para ver caracteres ocultos. |
