@@ -132,7 +132,6 @@ Ele representa a configuração básica de qualquer máquina:
 - Instala o **Extension Manager** (`gnome-shell-extension-manager`) para você instalar a extensão **Dash to Panel**
   (abra o Extension Manager, aba *Browse*, e busque por *Dash to Panel*).
 - Instala o `dconf-editor`.
-- Instala a fonte **Poppins** (copia os `.ttf` de `Poppins/` para `~/.local/share/fonts` e atualiza o cache de fontes).
 - Ativa a **luz noturna** com temperatura de 2700 K, praticamente o dia todo (das 22:00 às 21:58).
 - Força o esquema de cores escuro (`prefer-dark`).
 - Oculta a pasta `snap` na pasta pessoal (adiciona `snap` ao `~/.hidden`, uma única vez).
@@ -381,7 +380,6 @@ linux_apps_installer/
 ├── modern-terminal/
 │   └── setup-ghostty.sh             # Instala e configura Ghostty/zsh/Starship/...
 ├── DevIcons/                        # Ícones e tipos MIME para dev-icons.sh
-├── Poppins/                         # Fonte Poppins (licença OFL incluída)
 ├── docs/
 │   ├── modern-terminal.md           # Documentação do Modern Terminal
 │   └── terminal-customization.html  # Guia visual + laboratório de prompt
@@ -400,7 +398,7 @@ linux_apps_installer/
 | `~/.zshrc`, `~/.bash_aliases` | Modern Terminal | Bloco `modern-terminal` (com backup) |
 | `~/.bashrc`, `~/.zshrc` | Node | Linhas de carregamento do nvm |
 | `~/.config/ghostty/config.ghostty`, `~/.config/starship.toml` | Modern Terminal | Reescritos a cada execução (com backup) |
-| `~/.local/share/fonts/` | Modern Terminal, default-pack | FiraCode Nerd Font, Poppins |
+| `~/.local/share/fonts/` | Modern Terminal | FiraCode Nerd Font |
 | `~/.local/share/icons/Yaru`, `~/.local/share/mime/packages/dev-icons.xml` | `dev-icons.sh` (manual) | Ícones de tipos de arquivo e o tipo Dockerfile |
 | `~/.local/share/themes/Dracula`, `~/.config/gtk-4.0/` | Dracula Theme | Tema e CSS do GTK4 |
 | `~/.docker/config.json` | Docker | Formato do `docker ps` (só se não existir) |
@@ -515,5 +513,4 @@ instalador de novo, isoladamente: `bash src/<app>.sh`.
 
 ## Licenças de terceiros
 
-- A fonte **Poppins** (`Poppins/`) é distribuída sob a SIL Open Font License; veja `Poppins/OFL.txt`.
-- Os demais programas são instalados a partir das fontes oficiais, cada um com a sua licença.
+- Os programas são instalados a partir das fontes oficiais, cada um com a sua licença.

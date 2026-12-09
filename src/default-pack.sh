@@ -68,11 +68,6 @@ if ! command -v tldr >/dev/null 2>&1; then
     fi
 fi
 
-# --- Poppins font ---
-mkdir -p "$HOME/.local/share/fonts"
-try cp -u Poppins/*.ttf "$HOME/.local/share/fonts/"
-try fc-cache -f "$HOME/.local/share/fonts"
-
 # --- GNOME settings ---
 # Night light: 2700K from 22:00 until 21:58 (practically always on)
 gsettings set org.gnome.settings-daemon.plugins.color night-light-enabled true
